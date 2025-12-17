@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC02_GET_UsersByID</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d0fb51b0-8f4f-4f4f-954b-1ecd61d0bc75</testCaseGuid>
+</TestCaseEntity>
